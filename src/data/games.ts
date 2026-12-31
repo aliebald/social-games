@@ -271,4 +271,15 @@ export const games: Game[] = [
     id: "TqR7mWk2LxN9aVb4HsDe",
     tags: [tags.guessing, tags.ffa, tags.teams, tags.short],
   },
+  {
+    title: "SpeedTypers",
+    description:
+      'Typing race game where friends compete on the same text, plus several typing mini-games.\n\nIn a race, everyone types the same passage, and the faster and more accurately you type, the sooner you reach the finish. Other modes change the goal: in Knockout the slowest typist drops out after each round until one is left, and in Cloud Jump you type the word on one of two clouds, such as "river", to jump higher and stay ahead of the rising lava.',
+    websiteUrl: "https://speedtypers.com/",
+    thumbnail: "games/speedtypers.png",
+    minPlayers: 1,
+    maxPlayers: 10,
+    id: "Vn4KpQ8sHd2XcRj6TfLm",
+    tags: [tags.ffa, tags.short],
+  },
 ];
