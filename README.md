@@ -17,6 +17,12 @@ If you want to use basic auth to protect the page, see `.env.dist` for reference
 - Run `npm run build` to create a build
 - Optionally run `npm run serve` to serve the build
 
+## Tests
+
+`npm test` builds the app and compares screenshots against `src/tests/__screenshots__`. Run `npx playwright install chromium` once beforehand.
+
+After intended visual changes (including new games), run `npm run test:update` and check the new images. Screenshots are platform specific; the committed ones are from Windows.
+
 ## IDE Setup
 
 In case you want to make changes to the code, make sure eslint and prettier are configured correctly.

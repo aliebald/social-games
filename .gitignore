@@ -36,3 +36,6 @@ yarn-error.log*
 next-env.d.ts
 
 serviceAccountKey.json
+
+# test results (the baselines in src/tests/__screenshots__ are committed)
+/src/tests/__results__/

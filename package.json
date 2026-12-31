@@ -9,7 +9,9 @@
     "lint": "tsc --noEmit && eslint . && npm run prettier",
     "lint:tsc": "tsc --noEmit",
     "prettier": "prettier --check --ignore-path .gitignore ./src",
-    "prettify": "prettier --write --ignore-path .gitignore ./src"
+    "prettify": "prettier --write --ignore-path .gitignore ./src",
+    "test": "playwright test",
+    "test:update": "playwright test --update-snapshots"
   },
   "dependencies": {
     "@mantine/core": "^8.3.15",
@@ -25,6 +27,7 @@
     "react-flip-toolkit": "^7.2.4"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.1",
     "@types/lodash": "^4.17.23",
     "@types/node": "^25.3.0",
     "@types/react": "^19.2.14",
