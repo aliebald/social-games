@@ -19,9 +19,13 @@ If you want to use basic auth to protect the page, see `.env.dist` for reference
 
 ## Tests
 
-`npm test` builds the app and compares screenshots against `src/tests/__screenshots__`. Run `npx playwright install chromium` once beforehand.
+`npm test` runs the Vitest unit tests (also available as `npm run test:unit`), then builds the app and runs the Playwright end-to-end tests, which compare screenshots against `src/tests/__screenshots__`. Run `npx playwright install chromium` once beforehand.
 
 After intended visual changes (including new games), run `npm run test:update` and check the new images. Screenshots are platform specific; the committed ones are from Windows.
+
+## Link previews
+
+The preview image of the start page is `public/opengraph-image.png`. The images of the `/game/[id]` pages are drawn from `src/data/games.ts` during the build, see `src/organisms/gameImage`. Tag colors have to be 6-digit hex colors (e.g. `#82c91e`), as Mantine color names do not work in these images.
 
 ## IDE Setup
 

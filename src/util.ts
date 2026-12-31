@@ -8,3 +8,20 @@ export function getRandomArrayElements<T>(arr: T[], max?: number) {
   const shuffled = arr.sort(() => 0.5 - Math.random());
   return shuffled.slice(0, num);
 }
+
+export const openGraphImageSize = { width: 1200, height: 630 };
+
+export function getPlayerRange(minPlayers?: number, maxPlayers?: number) {
+  if (minPlayers === undefined && maxPlayers === undefined) return "";
+  if (minPlayers === undefined) {
+    return `Up to ${maxPlayers} player${getPluralS(maxPlayers!)}`;
+  }
+  if (maxPlayers === undefined) {
+    return `${minPlayers} or more players`;
+  }
+  return `${minPlayers} to ${maxPlayers} players`;
+}
+
+function getPluralS(num: number) {
+  return num === 0 || num > 1 ? "s" : "";
+}

@@ -1,12 +1,13 @@
 import styles from "./gameImageWithFallback.module.css";
 import { Game } from "@/data/games";
 import { AspectRatio, Center, Image, Title } from "@mantine/core";
+import { openGraphImageSize } from "@/util";
 
 interface GameImageWithFallbackProps {
   game: Game;
 }
 
-const openGraphRatio = 1200 / 630;
+const openGraphRatio = openGraphImageSize.width / openGraphImageSize.height;
 
 export default function GameImageWithFallback({
   game,

@@ -10,7 +10,9 @@
     "lint:tsc": "tsc --noEmit",
     "prettier": "prettier --check --ignore-path .gitignore ./src",
     "prettify": "prettier --write --ignore-path .gitignore ./src",
-    "test": "playwright test",
+    "test": "npm run test:unit && npm run test:playwright",
+    "test:unit": "vitest run",
+    "test:playwright": "playwright test",
     "test:update": "playwright test --update-snapshots"
   },
   "dependencies": {
@@ -27,6 +29,7 @@
     "react-flip-toolkit": "^7.2.4"
   },
   "devDependencies": {
+    "@expo-google-fonts/open-sans": "^0.4.2",
     "@playwright/test": "^1.66.1",
     "@types/lodash": "^4.17.28",
     "@types/node": "^26.6.12",
@@ -39,6 +42,8 @@
     "postcss-preset-mantine": "^1.18.0",
     "postcss-simple-vars": "^7.0.1",
     "prettier": "^3.10.3",
-    "typescript": "^6.0.3"
+    "sharp": "^0.35.6",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
   }
 }

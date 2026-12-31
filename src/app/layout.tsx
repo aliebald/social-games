@@ -13,6 +13,7 @@ import {
   MantineProvider,
 } from "@mantine/core";
 import theme from "@/theme";
+import { openGraphImageSize } from "@/util";
 import Header from "@/organisms/header/header";
 import Footer from "@/organisms/footer/footer";
 
@@ -28,8 +29,7 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/opengraph-image.png",
-        width: 1200,
-        height: 630,
+        ...openGraphImageSize,
       },
     ],
     type: "website",

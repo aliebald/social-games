@@ -4,6 +4,8 @@ const baseURL = "http://localhost:3100";
 
 export default defineConfig({
   testDir: "src/tests",
+  // Run by Vitest.
+  testIgnore: "unit/**",
   outputDir: "src/tests/__results__",
   snapshotPathTemplate: "{testDir}/__screenshots__/{platform}/{arg}{ext}",
   // Strict enough to notice small color changes.
