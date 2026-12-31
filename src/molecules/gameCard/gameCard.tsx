@@ -30,7 +30,7 @@ function GameCard(
       {...domProps}
     >
       <Card.Section>
-        <GameImageWithFallback game={game} height={180} />
+        <GameImageWithFallback game={game} />
       </Card.Section>
       <Card.Section p="xs">
         <Group justify="space-between" gap={0}>

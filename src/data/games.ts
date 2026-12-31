@@ -87,7 +87,7 @@ export const games: Game[] = [
     maxPlayers: 4,
     title: "Geotastic",
     websiteUrl: "https://geotastic.net",
-    thumbnail: "games/geotastic.png",
+    thumbnail: "games/geotastic.webp",
     minPlayers: 1,
     id: "DLuZi2vjIobS7SLfFLar",
     tags: [tags.geography, tags.guessing],

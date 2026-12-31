@@ -1,32 +1,35 @@
 import styles from "./gameImageWithFallback.module.css";
 import { Game } from "@/data/games";
-import { Center, Image, Title } from "@mantine/core";
+import { AspectRatio, Center, Image, Title } from "@mantine/core";
 
 interface GameImageWithFallbackProps {
   game: Game;
-  height: number;
 }
+
+const openGraphRatio = 1200 / 630;
 
 export default function GameImageWithFallback({
   game,
-  height,
 }: GameImageWithFallbackProps) {
   if (game.thumbnail !== null) {
     return (
-      <Image
-        src={game.thumbnail}
-        alt={game.title}
-        fallbackSrc={`https://placehold.co/300x200/25262b/c1c2c5?text=${game.title}`}
-        height={height}
-      />
+      <AspectRatio ratio={openGraphRatio}>
+        <Image
+          src={game.thumbnail}
+          alt={game.title}
+          fallbackSrc={`https://placehold.co/600x315/25262b/c1c2c5?text=${game.title}`}
+        />
+      </AspectRatio>
     );
   }
 
   return (
-    <Center w="100%" h={height} className={styles.noImageContainer}>
-      <Title order={2} size="h1" className={styles.fallbackText}>
-        {game.title}
-      </Title>
-    </Center>
+    <AspectRatio ratio={openGraphRatio}>
+      <Center className={styles.noImageContainer}>
+        <Title order={2} size="h1" className={styles.fallbackText}>
+          {game.title}
+        </Title>
+      </Center>
+    </AspectRatio>
   );
 }

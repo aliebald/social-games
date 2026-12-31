@@ -30,7 +30,7 @@ export default function GameDetailsModal({
       <Modal.Overlay backgroundOpacity={0.5} blur={2} />
       <Modal.Content>
         <Modal.CloseButton className={styles.closeBtn} variant="outlined" />
-        <GameImageWithFallback game={game} height={200} />
+        <GameImageWithFallback game={game} />
         <Modal.Body pt="md">
           <Group justify="space-between" gap="xs" wrap="wrap">
             <Title size="h1" order={3} fw={500}>
