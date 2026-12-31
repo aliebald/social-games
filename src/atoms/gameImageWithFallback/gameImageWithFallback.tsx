@@ -15,7 +15,7 @@ export default function GameImageWithFallback({
     return (
       <AspectRatio ratio={openGraphRatio}>
         <Image
-          src={game.thumbnail}
+          src={`/thumbnails/${game.thumbnail}`}
           alt={game.title}
           fallbackSrc={`https://placehold.co/600x315/25262b/c1c2c5?text=${game.title}`}
         />

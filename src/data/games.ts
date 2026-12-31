@@ -16,14 +16,14 @@ export const games: Game[] = [
     description:
       "Puzzle together in this free-to-win modern yet familiar online stacker in the same genre as Tetris. Play multiplayer games against friends and foes all over the world, or claim a spot on the leaderboards - the stacker future is yours!",
     minPlayers: 1,
-    thumbnail: "games/tetr-io.png",
+    thumbnail: "tetr-io.png",
     title: "TETR.IO",
     websiteUrl: "https://tetr.io/",
     id: "0b9CxcLWRMKrwnjL6I7o",
     tags: [tags.ffa, tags.short],
   },
   {
-    thumbnail: "games/haxball.png",
+    thumbnail: "haxball.png",
     minPlayers: 2,
     websiteUrl: "https://www.haxball.com/",
     title: "HaxBall",
@@ -34,7 +34,7 @@ export const games: Game[] = [
   },
   {
     minPlayers: 2,
-    thumbnail: "games/dominion.png",
+    thumbnail: "dominion.png",
     maxPlayers: 6,
     description: "Dominion Online Web Client",
     title: "Dominion",
@@ -44,7 +44,7 @@ export const games: Game[] = [
   },
   {
     websiteUrl: "https://curvefever.pro/",
-    thumbnail: "games/curve-fever.png",
+    thumbnail: "curve-fever.png",
     minPlayers: 1,
     maxPlayers: 10,
     title: "Curve Fever",
@@ -54,7 +54,7 @@ export const games: Game[] = [
     tags: [tags.ffa],
   },
   {
-    thumbnail: "games/rocketcrab.jpg",
+    thumbnail: "rocketcrab.jpg",
     description: "Collection of mobile friendly party games",
     websiteUrl: "https://rocketcrab.com/",
     title: "Rocketcrab",
@@ -67,13 +67,13 @@ export const games: Game[] = [
     title: "Bad Cards",
     description:
       "Bad Cards is a Cards Against Humanity like party game where players fill in the blanks of outrageous statements with even more outrageous and often politically incorrect responses. It thrives on dark humor and encourages players to push the boundaries of social acceptability for comedic effect.",
-    thumbnail: "games/bad-cards.png",
+    thumbnail: "bad-cards.png",
     id: "76orSKaDaBQJougaDiXS",
     tags: [tags.cards, tags.ffa],
   },
   {
     title: "Bonk",
-    thumbnail: "games/bonk.jpg",
+    thumbnail: "bonk.jpg",
     websiteUrl: "https://bonk.io/",
     minPlayers: 2,
     description:
@@ -87,13 +87,13 @@ export const games: Game[] = [
     maxPlayers: 4,
     title: "Geotastic",
     websiteUrl: "https://geotastic.net",
-    thumbnail: "games/geotastic.webp",
+    thumbnail: "geotastic.webp",
     minPlayers: 1,
     id: "DLuZi2vjIobS7SLfFLar",
     tags: [tags.geography, tags.guessing],
   },
   {
-    thumbnail: "games/geoguessr.png",
+    thumbnail: "geoguessr.png",
     description:
       "Geography game which takes you on a journey around the world and challenges your ability to recognize your surroundings.",
     maxPlayers: 10,
@@ -104,7 +104,7 @@ export const games: Game[] = [
   },
   {
     maxPlayers: 4,
-    thumbnail: "games/colonist.png",
+    thumbnail: "colonist.png",
     websiteUrl: "https://colonist.io/",
     title: "Colonist.io",
     minPlayers: 1,
@@ -113,7 +113,7 @@ export const games: Game[] = [
     tags: [tags.ffa],
   },
   {
-    thumbnail: "games/lostgamer.png",
+    thumbnail: "lostgamer.png",
     minPlayers: 1,
     description:
       "Geoguessr, but with video game worlds. Get dropped into a video game world, use your surroundings and knowledge to locate where you are. The more precise your guess, the more points you score!",
@@ -125,7 +125,7 @@ export const games: Game[] = [
   },
   {
     websiteUrl: "https://boardgamearena.com/",
-    thumbnail: "games/wizard.jpg",
+    thumbnail: "wizard.jpg",
     description:
       "Fast-paced trick-taking card game with simple rules and a certain amount of schadenfreude",
     title: "Wizard",
@@ -141,14 +141,14 @@ export const games: Game[] = [
     maxPlayers: 10,
     websiteUrl: "https://www.funnode.com/",
     minPlayers: 2,
-    thumbnail: "games/fun-node.jpg",
+    thumbnail: "fun-node.jpg",
     id: "O2mypwwOdRPSWvvtvqPv",
     tags: [tags.collection],
   },
   {
     minPlayers: 2,
     websiteUrl: "https://www.outofcontext.party/",
-    thumbnail: "games/out-of-context.png",
+    thumbnail: "out-of-context.png",
     title: "Out Of Context",
     description:
       "Out Of Context Party Games - Contains multiple games.\n\nFree online social party games for 2+ players. Similar to Jackbox games, Drawphone and Telestrations, and more!",
@@ -156,7 +156,7 @@ export const games: Game[] = [
     tags: [],
   },
   {
-    thumbnail: "games/fishbowl.jpg",
+    thumbnail: "fishbowl.jpg",
     websiteUrl: "https://fishbowl-game.com/",
     title: "Fishbowl",
     minPlayers: 4,
@@ -168,7 +168,7 @@ export const games: Game[] = [
   {
     description:
       "Provide answers to prompts and decide which answer is the best or funniest. \n\nCan be played with three players, but is better with more. ",
-    thumbnail: "games/qwiq-wit.png",
+    thumbnail: "qwiq-wit.png",
     websiteUrl: "https://qwiqwit.com/",
     title: "QwiqWit",
     minPlayers: 3,
@@ -180,7 +180,7 @@ export const games: Game[] = [
     title: "Frantic",
     websiteUrl: "https://frantic.online/",
     description: "Uno-like card game ",
-    thumbnail: "games/frantic.png",
+    thumbnail: "frantic.png",
     minPlayers: 2,
     id: "ePosU8MORiQz4AlDKmD9",
     tags: [tags.cards, tags.ffa],
@@ -188,7 +188,7 @@ export const games: Game[] = [
   {
     maxPlayers: 10,
     minPlayers: 5,
-    thumbnail: "games/secret.png",
+    thumbnail: "secret.png",
     description:
       "Secret Hitler is a dramatic game of political intrigue and betrayal set in 1930's Germany. Players are secretly divided into two teams - liberals and fascists. Known only to each other, the fascists coordinate to sow distrust and install their cold-blooded leader. The liberals must find and stop the Secret Hitler before it’s too late.\n\nEffectively this is a take on the classic social deduction/hidden role board game genre such as Werewolf and Mafia, but closer to the Resistance. Games are 5-10 players, the minority (fascists) know who everyone is and the majority (liberals) don't know anything. Over the course of the game the liberals need to try to identify the fascists to win and the fascists need to remain hidden, with an extra \"superfascist\" role with an additional win condition for both sides.\n\n(Text & image source: github.com/cozuya/secret-hitler)",
     websiteUrl: "https://secrethitler.io/",
@@ -202,13 +202,13 @@ export const games: Game[] = [
     description:
       "Free online multiplayer drawing and guessing pictionary game.",
     minPlayers: 2,
-    thumbnail: "games/skribbl-io.png",
+    thumbnail: "skribbl-io.png",
     maxPlayers: 20,
     id: "lWcfKlaSrcaMOfznKTfB",
     tags: [tags.short, tags.draw, tags.ffa, tags.guessing],
   },
   {
-    thumbnail: "games/snakeout.jpg",
+    thumbnail: "snakeout.jpg",
     description:
       'Snakeout is a game in which a team of loyalists is infiltrated by a group of snakes. The loyalists must try to figure out who the snakes are, and the snakes must try to keep the loyalists from figuring out their identity. The game is separated into five missions. The first team to "win" three missions wins the game.',
     minPlayers: 5,
@@ -222,7 +222,7 @@ export const games: Game[] = [
     title: "Draw Battle",
     minPlayers: 4,
     websiteUrl: "https://drawbattle.io/",
-    thumbnail: "games/drawbattle.png",
+    thumbnail: "drawbattle.png",
     description:
       "Drawing game where two teams face off with a frantic final round. Guess words faster than the other team to win!",
     id: "nTh9WbBFPxWB8fMzuVqj",
@@ -241,7 +241,7 @@ export const games: Game[] = [
   },
   {
     description: "Stille-Post-Onlinespiel",
-    thumbnail: "games/gartic-phone.png",
+    thumbnail: "gartic-phone.png",
     maxPlayers: 50,
     title: "Gartic Phone",
     websiteUrl: "https://garticphone.com/de",
@@ -252,7 +252,7 @@ export const games: Game[] = [
   {
     description:
       "Online game room for playing Codenames – just invite your friends.",
-    thumbnail: "games/codenames.png",
+    thumbnail: "codenames.png",
     websiteUrl: "https://codenames.game/",
     minPlayers: 4,
     title: "Codenames",
@@ -265,7 +265,7 @@ export const games: Game[] = [
       "Word and trivia game where everyone answers the same prompts, and rarer correct answers drill deeper.\n\n" +
       'Each round gives you a prompt, such as "Name a string instrument", and a short time to type one valid answer. Being correct isn\'t enough to get ahead: the less common your answer, the further your mole digs. If everyone else says "guitar", answering "mandolin" earns you more meters. Answers are ranked from common Gravel up to rare Diamond, so the challenge is to think past the first thing that comes to mind while still beating the clock. Some multiplayer modes add a twist, such as trying to think like your partner or passing the dynamite before it blows.',
     websiteUrl: "https://drill-the-earth.pages.dev/en",
-    thumbnail: "games/drill-the-earth.png",
+    thumbnail: "drill-the-earth.png",
     minPlayers: 1,
     maxPlayers: 8,
     id: "TqR7mWk2LxN9aVb4HsDe",
@@ -276,7 +276,7 @@ export const games: Game[] = [
     description:
       'Typing race game where friends compete on the same text, plus several typing mini-games.\n\nIn a race, everyone types the same passage, and the faster and more accurately you type, the sooner you reach the finish. Other modes change the goal: in Knockout the slowest typist drops out after each round until one is left, and in Cloud Jump you type the word on one of two clouds, such as "river", to jump higher and stay ahead of the rising lava.',
     websiteUrl: "https://speedtypers.com/",
-    thumbnail: "games/speedtypers.png",
+    thumbnail: "speedtypers.png",
     minPlayers: 1,
     maxPlayers: 10,
     id: "Vn4KpQ8sHd2XcRj6TfLm",

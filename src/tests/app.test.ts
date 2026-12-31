@@ -97,6 +97,32 @@ test("game details open and close", async ({ page }) => {
   await expect(dialog(page)).toBeHidden();
 });
 
+test("open game details are kept in the url", async ({ page }) => {
+  await open(page);
+
+  await cards(page).first().locator("p").last().click();
+  await expect(page).toHaveURL(`/game/${games[0].id}`);
+
+  await page.reload();
+  await expect(dialog(page)).toContainText(games[0].title);
+
+  await page.keyboard.press("Escape");
+  await expect(dialog(page)).toBeHidden();
+  await expect(page).toHaveURL("/");
+});
+
+test("game path opens the details with images", async ({ page }) => {
+  await page.goto(`/game/${games[0].id}`);
+  await expect(dialog(page)).toContainText(games[0].title);
+  // Fails for images which do not load, e.g. due to a relative url.
+  await settle(page);
+});
+
+test("unknown game path redirects to the list", async ({ page }) => {
+  await page.goto("/game/unknown");
+  await expect(page).toHaveURL("/");
+});
+
 test("tag description on hover", async ({ page }) => {
   await open(page);
   await cards(page).locator(".mantine-Badge-root").first().hover();
