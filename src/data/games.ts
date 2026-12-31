@@ -259,4 +259,16 @@ export const games: Game[] = [
     id: "ykGvtVZcIhdyQXgoFdTr",
     tags: [tags.teams, tags.guessing],
   },
+  {
+    title: "Drill the Earth",
+    description:
+      "Word and trivia game where everyone answers the same prompts, and rarer correct answers drill deeper.\n\n" +
+      'Each round gives you a prompt, such as "Name a string instrument", and a short time to type one valid answer. Being correct isn\'t enough to get ahead: the less common your answer, the further your mole digs. If everyone else says "guitar", answering "mandolin" earns you more meters. Answers are ranked from common Gravel up to rare Diamond, so the challenge is to think past the first thing that comes to mind while still beating the clock. Some multiplayer modes add a twist, such as trying to think like your partner or passing the dynamite before it blows.',
+    websiteUrl: "https://drill-the-earth.pages.dev/en",
+    thumbnail: "games/drill-the-earth.png",
+    minPlayers: 1,
+    maxPlayers: 8,
+    id: "TqR7mWk2LxN9aVb4HsDe",
+    tags: [tags.guessing, tags.ffa, tags.teams, tags.short],
+  },
 ];
