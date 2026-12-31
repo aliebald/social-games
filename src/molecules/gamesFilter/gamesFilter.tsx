@@ -110,7 +110,7 @@ export default function GamesFilter({
         }
       />
 
-      <Collapse in={showFilter} transitionDuration={300}>
+      <Collapse expanded={showFilter} transitionDuration={300}>
         <SimpleGrid
           cols={{ base: 1, sm: 2 }}
           spacing="md"

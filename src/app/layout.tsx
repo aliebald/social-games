@@ -9,6 +9,7 @@ import {
   ColorSchemeScript,
   MantineColorScheme,
   mantineHtmlProps,
+  v8CssVariablesResolver,
   MantineProvider,
 } from "@mantine/core";
 import theme from "@/theme";
@@ -54,7 +55,12 @@ export default function RootLayout({ children }: RootLayoutProps) {
         <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
       </head>
       <body>
-        <MantineProvider theme={theme} defaultColorScheme={defaultColorScheme}>
+        <MantineProvider
+          theme={theme}
+          defaultColorScheme={defaultColorScheme}
+          // Keeps the transparent pre 9.0 "light" variant colors
+          cssVariablesResolver={v8CssVariablesResolver}
+        >
           <Analytics />
           <SpeedInsights />
           <div className={styles.mainLayout}>

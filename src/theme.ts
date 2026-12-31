@@ -16,6 +16,8 @@ const theme = createTheme({
       "#101113",
     ],
   },
+  // Pre 9.0 default, see https://mantine.dev/guides/8x-to-9x/
+  defaultRadius: "sm",
   primaryColor: "cyan",
   primaryShade: { light: 6, dark: 9 },
 });
