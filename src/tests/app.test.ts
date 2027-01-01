@@ -101,7 +101,7 @@ test("open game details are kept in the url", async ({ page }) => {
   await open(page);
 
   await cards(page).first().locator("p").last().click();
-  await expect(page).toHaveURL(`/game/${games[0].id}`);
+  await expect(page).toHaveURL(`/game/${games[0].slug}`);
 
   await page.reload();
   await expect(dialog(page)).toContainText(games[0].title);
@@ -112,7 +112,7 @@ test("open game details are kept in the url", async ({ page }) => {
 });
 
 test("game path opens the details with images", async ({ page }) => {
-  await page.goto(`/game/${games[0].id}`);
+  await page.goto(`/game/${games[0].slug}`);
   await expect(dialog(page)).toContainText(games[0].title);
   // Fails for images which do not load, e.g. due to a relative url.
   await settle(page);

@@ -13,3 +13,11 @@ test.each(games)("tags of $title use 6-digit hex colors", ({ tags }) => {
     }
   }
 });
+
+// The slug of the title is the url of the game.
+test("every game has its own url", () => {
+  const slugs = games.map(({ slug }) => slug);
+
+  expect(slugs).not.toContain("");
+  expect(slugs.filter((slug, i) => slugs.indexOf(slug) !== i)).toEqual([]);
+});

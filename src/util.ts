@@ -9,6 +9,20 @@ export function getRandomArrayElements<T>(arr: T[], max?: number) {
   return shuffled.slice(0, num);
 }
 
+/**
+ * Turns a title into a url segment of only a-z, 0-9 and hyphens. Spaces and
+ * hyphens separate words, accents are removed and other characters dropped.
+ */
+export function getSlug(title: string) {
+  return title
+    .normalize("NFKD")
+    .toLowerCase()
+    .replace(/[^a-z0-9\s-]/g, "")
+    .split(/[\s-]+/)
+    .filter(Boolean)
+    .join("-");
+}
+
 export const openGraphImageSize = { width: 1200, height: 630 };
 
 export function getPlayerRange(minPlayers?: number, maxPlayers?: number) {

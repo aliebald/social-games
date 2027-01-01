@@ -20,7 +20,7 @@ test("home page uses the static preview image", async ({ page }) => {
 
 for (const game of games) {
   test(`preview of ${game.title}`, async ({ page, request }) => {
-    await page.goto(`/game/${game.id}`);
+    await page.goto(`/game/${game.slug}`);
     const title = `Social Games - ${game.title}`;
     // The description of the site, from the root layout.
     const siteDescription = await meta(page, "description").getAttribute(
@@ -34,7 +34,7 @@ for (const game of games) {
     );
     await expect(meta(page, "og:url")).toHaveAttribute(
       "content",
-      new RegExp(`/game/${game.id}$`)
+      new RegExp(`/game/${game.slug}$`)
     );
     await expect(meta(page, "og:image:alt")).toHaveAttribute("content", title);
     await expect(meta(page, "twitter:image:alt")).toHaveAttribute(
@@ -42,7 +42,7 @@ for (const game of games) {
       title
     );
     const path = await imagePath(page);
-    expect(path).toContain(`/game/${game.id}/opengraph-image`);
+    expect(path).toContain(`/game/${game.slug}/opengraph-image`);
     expect(await imagePath(page, "twitter:image")).toBe(path);
 
     const image = await request.get(path);

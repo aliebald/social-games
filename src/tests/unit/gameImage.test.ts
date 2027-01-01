@@ -72,8 +72,8 @@ for (const game of games) {
 }
 
 const extremeGame: Game = {
-  id: "extreme",
   title: "Extreme",
+  slug: "extreme",
   description: "A very long description which goes on and on. ".repeat(20),
   websiteUrl: "https://example.com",
   thumbnail: "haxball.png",

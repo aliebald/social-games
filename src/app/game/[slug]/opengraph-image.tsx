@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { games } from "@/data/games";
+import { findGameBySlug, games } from "@/data/games";
 import gameImage from "@/organisms/gameImage/gameImage";
 
 // All images are generated at build time. Their tags in the page are set by
@@ -7,16 +7,16 @@ import gameImage from "@/organisms/gameImage/gameImage";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return games.map(({ id }) => ({ id }));
+  return games.map(({ slug }) => ({ slug }));
 }
 
 export default async function Image({
   params,
 }: {
-  params: Promise<{ id: string }>;
+  params: Promise<{ slug: string }>;
 }) {
-  const { id } = await params;
-  const game = games.find((game) => game.id === id);
+  const { slug } = await params;
+  const game = findGameBySlug(slug);
   if (game === undefined) {
     notFound();
   }

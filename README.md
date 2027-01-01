@@ -25,7 +25,7 @@ After intended visual changes (including new games), run `npm run test:update` a
 
 ## Link previews
 
-The preview image of the start page is `public/opengraph-image.png`. The images of the `/game/[id]` pages are drawn from `src/data/games.ts` during the build, see `src/organisms/gameImage`. Tag colors have to be 6-digit hex colors (e.g. `#82c91e`), as Mantine color names do not work in these images.
+The preview image of the start page is `public/opengraph-image.png`. The images of the `/game/[slug]` pages are drawn from `src/data/games.ts` during the build, see `src/organisms/gameImage`. Tag colors have to be 6-digit hex colors (e.g. `#82c91e`), as Mantine color names do not work in these images.
 
 ## IDE Setup
 

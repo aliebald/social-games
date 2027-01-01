@@ -42,14 +42,14 @@ interface GamesGridProps {
 
 export default function GamesGrid({ games, openDetails }: GamesGridProps) {
   return (
-    <Flipper flipKey={games.map((game) => game.id).join()} spring="noWobble">
+    <Flipper flipKey={games.map((game) => game.slug).join()} spring="noWobble">
       <SimpleGrid
         cols={{ base: 1, xs: 2, sm: 3, md: 4, lg: 5, xl: 6 }}
         spacing={{ base: "xs", sm: "md" }}
       >
         {games.map((game) => (
           <FlippedGameCard
-            key={game.id}
+            key={game.slug}
             game={game}
             openDetails={openDetails}
           />
@@ -70,7 +70,7 @@ function FlippedGameCard({ game, openDetails }: FlippedGameCardProps) {
     [game, openDetails]
   );
   return (
-    <Flipped flipId={game.id} onAppear={onAppear} onExit={onExit}>
+    <Flipped flipId={game.slug} onAppear={onAppear} onExit={onExit}>
       {(flippedProps) => (
         <GameCard
           game={game}

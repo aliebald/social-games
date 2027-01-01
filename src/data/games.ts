@@ -1,7 +1,7 @@
+import { getSlug } from "../util";
 import { Tag, tags } from "./tags";
 
-export interface Game {
-  id: string;
+interface GameData {
   title: string;
   description: string;
   websiteUrl: string;
@@ -11,7 +11,12 @@ export interface Game {
   maxPlayers?: number;
 }
 
-export const games: Game[] = [
+export interface Game extends GameData {
+  /** The url of the game, made from its title. */
+  slug: string;
+}
+
+const gameData: GameData[] = [
   {
     description:
       "Puzzle together in this free-to-win modern yet familiar online stacker in the same genre as Tetris. Play multiplayer games against friends and foes all over the world, or claim a spot on the leaderboards - the stacker future is yours!",
@@ -19,7 +24,6 @@ export const games: Game[] = [
     thumbnail: "tetr-io.png",
     title: "TETR.IO",
     websiteUrl: "https://tetr.io/",
-    id: "0b9CxcLWRMKrwnjL6I7o",
     tags: [tags.ffa, tags.short],
   },
   {
@@ -29,7 +33,6 @@ export const games: Game[] = [
     title: "HaxBall",
     description: "Physics-based multiplayer soccer game where teamwork is key.",
     maxPlayers: 15,
-    id: "1GGhbIl62AWUY8A0ql1g",
     tags: [tags.short, tags.teams],
   },
   {
@@ -39,7 +42,6 @@ export const games: Game[] = [
     description: "Dominion Online Web Client",
     title: "Dominion",
     websiteUrl: "https://dominion.games/",
-    id: "3NySaTAAKzPCnColBWhS",
     tags: [tags.long, tags.cards],
   },
   {
@@ -50,7 +52,6 @@ export const games: Game[] = [
     title: "Curve Fever",
     description:
       "A kind of competitive multiplayer snake.\n\nOfficial description: Curve fever is an action packed snake like online multiplayer browser game. Customize your ship, enter the arena and destroy your friends!",
-    id: "6KLS9VDZGfxxmgZkHrHq",
     tags: [tags.ffa],
   },
   {
@@ -58,7 +59,6 @@ export const games: Game[] = [
     description: "Collection of mobile friendly party games",
     websiteUrl: "https://rocketcrab.com/",
     title: "Rocketcrab",
-    id: "6mzwmdnkkvden2gS5aGQ",
     tags: [tags.collection],
   },
   {
@@ -68,7 +68,6 @@ export const games: Game[] = [
     description:
       "Bad Cards is a Cards Against Humanity like party game where players fill in the blanks of outrageous statements with even more outrageous and often politically incorrect responses. It thrives on dark humor and encourages players to push the boundaries of social acceptability for comedic effect.",
     thumbnail: "bad-cards.png",
-    id: "76orSKaDaBQJougaDiXS",
     tags: [tags.cards, tags.ffa],
   },
   {
@@ -78,7 +77,6 @@ export const games: Game[] = [
     minPlayers: 2,
     description:
       "Physics based minimalistic platformer, where the goal is to nudge the other players of a platform. Last one standing wins.",
-    id: "8AU2si600IINXRkctMXN",
     tags: [tags.ffa, tags.short, tags.teams],
   },
   {
@@ -89,7 +87,6 @@ export const games: Game[] = [
     websiteUrl: "https://geotastic.net",
     thumbnail: "geotastic.webp",
     minPlayers: 1,
-    id: "DLuZi2vjIobS7SLfFLar",
     tags: [tags.geography, tags.guessing],
   },
   {
@@ -99,7 +96,6 @@ export const games: Game[] = [
     maxPlayers: 10,
     title: "GeoGuessr",
     websiteUrl: "https://www.geoguessr.com",
-    id: "H9qZzAi7ZeM1kTZRUIuP",
     tags: [tags.geography, tags.guessing],
   },
   {
@@ -109,7 +105,6 @@ export const games: Game[] = [
     title: "Colonist.io",
     minPlayers: 1,
     description: "Settlers of Catan alternative",
-    id: "IfS4O9Kg0lsOssbBaEgr",
     tags: [tags.ffa],
   },
   {
@@ -120,7 +115,6 @@ export const games: Game[] = [
     title: "Lostgamer",
     maxPlayers: 100000,
     websiteUrl: "https://lostgamer.io",
-    id: "J8oKjPEnWZwLjidvyXjQ",
     tags: [tags.geography, tags.guessing, tags.ffa],
   },
   {
@@ -131,7 +125,6 @@ export const games: Game[] = [
     title: "Wizard",
     minPlayers: 3,
     maxPlayers: 6,
-    id: "JpwMvSvVUL7euTjDpqgL",
     tags: [tags.cards, tags.long],
   },
   {
@@ -142,7 +135,6 @@ export const games: Game[] = [
     websiteUrl: "https://www.funnode.com/",
     minPlayers: 2,
     thumbnail: "fun-node.jpg",
-    id: "O2mypwwOdRPSWvvtvqPv",
     tags: [tags.collection],
   },
   {
@@ -152,7 +144,6 @@ export const games: Game[] = [
     title: "Out Of Context",
     description:
       "Out Of Context Party Games - Contains multiple games.\n\nFree online social party games for 2+ players. Similar to Jackbox games, Drawphone and Telestrations, and more!",
-    id: "SRIqoDLF9gEo4cXZhs8w",
     tags: [],
   },
   {
@@ -162,7 +153,6 @@ export const games: Game[] = [
     minPlayers: 4,
     description:
       "Fishbowl is a virtual version of a guessing game. It consists of three rounds: Taboo, Charades, and Password.",
-    id: "WiqxuNYEYiy5fyrZ1maC",
     tags: [tags.guessing, tags.teams],
   },
   {
@@ -173,7 +163,6 @@ export const games: Game[] = [
     title: "QwiqWit",
     minPlayers: 3,
     maxPlayers: 12,
-    id: "YbntH3Rmkymf2jzXYqI9",
     tags: [],
   },
   {
@@ -182,7 +171,6 @@ export const games: Game[] = [
     description: "Uno-like card game ",
     thumbnail: "frantic.png",
     minPlayers: 2,
-    id: "ePosU8MORiQz4AlDKmD9",
     tags: [tags.cards, tags.ffa],
   },
   {
@@ -193,7 +181,6 @@ export const games: Game[] = [
       "Secret Hitler is a dramatic game of political intrigue and betrayal set in 1930's Germany. Players are secretly divided into two teams - liberals and fascists. Known only to each other, the fascists coordinate to sow distrust and install their cold-blooded leader. The liberals must find and stop the Secret Hitler before it’s too late.\n\nEffectively this is a take on the classic social deduction/hidden role board game genre such as Werewolf and Mafia, but closer to the Resistance. Games are 5-10 players, the minority (fascists) know who everyone is and the majority (liberals) don't know anything. Over the course of the game the liberals need to try to identify the fascists to win and the fascists need to remain hidden, with an extra \"superfascist\" role with an additional win condition for both sides.\n\n(Text & image source: github.com/cozuya/secret-hitler)",
     websiteUrl: "https://secrethitler.io/",
     title: "Secret Hitler",
-    id: "gbV3mamwXvEaM4UVSZBl",
     tags: [tags.socialDeduction, tags.teams],
   },
   {
@@ -204,7 +191,6 @@ export const games: Game[] = [
     minPlayers: 2,
     thumbnail: "skribbl-io.png",
     maxPlayers: 20,
-    id: "lWcfKlaSrcaMOfznKTfB",
     tags: [tags.short, tags.draw, tags.ffa, tags.guessing],
   },
   {
@@ -215,7 +201,6 @@ export const games: Game[] = [
     maxPlayers: 10,
     websiteUrl: "https://snakeout.tannerkrewson.com/",
     title: "Snakeout",
-    id: "nIxvnebprLGS5R6tmBIC",
     tags: [tags.socialDeduction, tags.teams],
   },
   {
@@ -225,7 +210,6 @@ export const games: Game[] = [
     thumbnail: "drawbattle.png",
     description:
       "Drawing game where two teams face off with a frantic final round. Guess words faster than the other team to win!",
-    id: "nTh9WbBFPxWB8fMzuVqj",
     tags: [tags.teams, tags.draw, tags.guessing],
   },
   {
@@ -236,7 +220,6 @@ export const games: Game[] = [
       "Collection of games including games like One Night Ultimate Werewolf and Codewords.",
     minPlayers: 2,
     websiteUrl: "https://netgames.io/games/",
-    id: "xH96Srp3GuTjM0hfKeoZ",
     tags: [tags.collection],
   },
   {
@@ -246,7 +229,6 @@ export const games: Game[] = [
     title: "Gartic Phone",
     websiteUrl: "https://garticphone.com/de",
     minPlayers: 2,
-    id: "yZSaxG7NdFP5hLeiYRXh",
     tags: [tags.draw, tags.short],
   },
   {
@@ -256,7 +238,6 @@ export const games: Game[] = [
     websiteUrl: "https://codenames.game/",
     minPlayers: 4,
     title: "Codenames",
-    id: "ykGvtVZcIhdyQXgoFdTr",
     tags: [tags.teams, tags.guessing],
   },
   {
@@ -268,7 +249,6 @@ export const games: Game[] = [
     thumbnail: "drill-the-earth.png",
     minPlayers: 1,
     maxPlayers: 8,
-    id: "TqR7mWk2LxN9aVb4HsDe",
     tags: [tags.guessing, tags.ffa, tags.teams, tags.short],
   },
   {
@@ -279,7 +259,14 @@ export const games: Game[] = [
     thumbnail: "speedtypers.png",
     minPlayers: 1,
     maxPlayers: 10,
-    id: "Vn4KpQ8sHd2XcRj6TfLm",
     tags: [tags.ffa, tags.short],
   },
 ];
+
+export const games: Game[] = gameData.map((game) => ({
+  ...game,
+  slug: getSlug(game.title),
+}));
+
+export const findGameBySlug = (slug: string) =>
+  games.find((game) => game.slug === slug);
